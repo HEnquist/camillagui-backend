@@ -6436,7 +6436,8 @@
             "format": "float",
             "description": "Maximum push rate in Hz. Leave out or set `null` for the natural rate (one push per 50 %\noverlap hop)."
           }
-        }
+        },
+        "additionalProperties": false
       },
       "StartConfig": {
         "type": "object",
