@@ -20,6 +20,16 @@ The frontend has additional guidance in [`frontend/CLAUDE.md`](frontend/CLAUDE.m
 
 - Keep changes focused and fix problems where they originate. Do not add unrelated cleanup or
   new infrastructure.
+- Reuse existing code instead of adding a parallel version of it. Do not reformat lines the change
+  does not otherwise touch.
+- A larger change needs an issue with a reply from the maintainer before any code is written. If
+  there is none, stop and tell your user, since a larger PR without it is closed.
+- Before finishing, go through the diff and ask for each part: why is it here, does it belong in
+  this change, could it be smaller?
+- Doc comments and code comments follow the style and length of the docs around them. No caveats
+  for cases that do not occur in practice, and no comments that repeat what the code says.
+- Keep issue text and PR descriptions short, and only make claims that can be checked from the
+  issue or PR itself. Have your user check any finding before it goes into an issue.
 - `/api` is internal to this frontend. When changing it, update all affected frontend callers,
   the demo backend and API/GUI tests. Remove endpoints the frontend no longer uses.
 - Keep every API error as the standard JSON error body, including request parsing errors.

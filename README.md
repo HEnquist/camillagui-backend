@@ -419,6 +419,7 @@ python -m pytest api/api_tests
 
 ## Contributing
 
-Discuss new features and significant changes in an issue before starting work. Keep pull
-requests focused; bug fixes and small improvements can go straight to a pull request.
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contribution guidelines.
+Bug fixes and small changes can go straight to a pull request. For anything larger, open an issue
+first and wait for a reply from the maintainer before writing the code. Pull requests go to the
+development branch of the upcoming version, never to `master`, so ask in the issue which branch to
+target. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contribution guidelines.
